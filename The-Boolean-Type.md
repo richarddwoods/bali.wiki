@@ -1,0 +1,1 @@
+The most basic data type in the Bali language is the Boolean, a type that represents the logic values of true and false
